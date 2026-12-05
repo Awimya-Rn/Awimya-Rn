@@ -147,7 +147,7 @@ me.displayGoals();
 
 [![Email](https://img.shields.io/badge/Email-04122F?style=for-the-badge&logo=gmail&logoColor=00C2FF)](mailto:mokhamm20@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A5CFF?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hamm-ez/)
-[![Instagram](https://img.shields.io/badge/Instagram-00C2FF?style=for-the-badge&logo=instagram&logoColor=04122F)](https://www.instagram.com/hamm._ez)
+[![Instagram](https://img.shields.io/badge/Instagram-00C2FF?style=for-the-badge&logo=instagram&logoColor=04122F)](https://www.instagram.com/mokhlhm)
 
 </div>
 
