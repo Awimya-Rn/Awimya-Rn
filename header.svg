@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="Mokhammad Ilham - Machine Learning and AI Enthusiast">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#020617"/>
+      <stop offset="0.6" stop-color="#05256e"/>
+      <stop offset="1" stop-color="#0a5cff"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0.4" stop-color="#d9ffe9" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#d9ffe9" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="frame"><rect width="1200" height="380" rx="14"/></clipPath>
+  </defs>
+  <style>
+    .title { font-family: 'Arial Black', Impact, sans-serif; font-weight: 900; font-style: italic; }
+    .sub { font-family: Arial, Helvetica, sans-serif; font-weight: 700; font-style: italic; }
+    .wave1 { animation: drift 9s linear infinite; }
+    .wave2 { animation: drift 14s linear infinite reverse; }
+    .halo { animation: pulse 4s ease-in-out infinite; }
+    .second { transform-origin: 960px 150px; animation: spin 12s steps(60) infinite; }
+    .shard { animation: float 6s ease-in-out infinite; }
+    @keyframes drift { from { transform: translateX(0); } to { transform: translateX(-400px); } }
+    @keyframes pulse { 0%, 100% { opacity: .6; } 50% { opacity: 1; } }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="380" fill="url(#sky)"/>
+
+    <!-- Bulan dan jam tengah malam -->
+    <circle class="halo" cx="960" cy="150" r="190" fill="url(#glow)"/>
+    <circle cx="960" cy="150" r="112" fill="#e6ffd9"/>
+    <circle cx="922" cy="118" r="20" fill="#c5ebc4" opacity=".7"/>
+    <circle cx="1002" cy="188" r="28" fill="#c5ebc4" opacity=".6"/>
+    <circle cx="960" cy="150" r="132" fill="none" stroke="#7fe7ff" stroke-width="3" stroke-dasharray="3 66.1"/>
+    <path d="M960 150 V72" stroke="#04122f" stroke-width="7" stroke-linecap="round"/>
+    <path d="M960 150 V98" stroke="#04122f" stroke-width="12" stroke-linecap="round"/>
+    <path class="second" d="M960 168 V55" stroke="#0a5cff" stroke-width="3"/>
+    <circle cx="960" cy="150" r="9" fill="#04122f"/>
+
+    <!-- Pecahan kaca -->
+    <g class="shard" fill="#7fe7ff">
+      <polygon points="760,40 792,62 750,92" opacity=".7"/>
+      <polygon points="1130,230 1160,215 1150,268" opacity=".55"/>
+      <polygon points="700,250 716,238 722,270" opacity=".8"/>
+    </g>
+
+    <!-- Panel miring -->
+    <polygon points="0,62 700,34 668,150 0,176" fill="#ffffff"/>
+    <polygon points="0,182 640,157 622,222 0,244" fill="#00c2ff"/>
+    <text class="title" x="48" y="112" font-size="54" fill="#04122f" transform="rotate(-2.2 48 112)">MOKHAMMAD</text>
+    <text class="title" x="260" y="158" font-size="54" fill="#0a5cff" transform="rotate(-2.2 260 158)">ILHAM</text>
+    <text class="sub" x="50" y="216" font-size="25" fill="#04122f" transform="rotate(-2 50 216)">MACHINE LEARNING &amp; AI ENTHUSIAST</text>
+    <text class="sub" x="50" y="288" font-size="20" fill="#ffffff" letter-spacing="4">00:00 // THE DARK HOUR</text>
+
+    <!-- Air -->
+    <path class="wave1" fill="#00c2ff" opacity=".35" d="M0 322 Q100 292 200 322 T400 322 T600 322 T800 322 T1000 322 T1200 322 T1400 322 T1600 322 V380 H0 Z"/>
+    <path class="wave2" fill="#7fe7ff" opacity=".3" d="M0 346 Q100 322 200 346 T400 346 T600 346 T800 346 T1000 346 T1200 346 T1400 346 T1600 346 V380 H0 Z"/>
+  </g>
+</svg>
