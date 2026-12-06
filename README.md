@@ -75,6 +75,8 @@ Having a deep interest in the world of technology makes me an aspiring Software 
   <img width="12" />
   <img src="https://cdn.simpleicons.org/astro/FF5D01" height="40" alt="Astro" />
   <img width="12" />
+  <img src="https://cdn.simpleicons.org/vuedotjs/42b883" height="40" alt="Vue.js" />
+  <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="40" alt="Bootstrap" />
   <img width="12" />
   <img src="https://cdn.simpleicons.org/nodedotjs/339933" height="40" alt="Node.js" />
