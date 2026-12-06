@@ -21,8 +21,8 @@
 
 > **NAME** : Mokhammad Ilham
 > **CLASS** : Aspiring Software Developer
-> **ARCANA** : 0 · The Fool, awal dari sebuah perjalanan
-> **QUEST** : Mencari kesempatan emas di dunia profesional
+> **ARCANA** : 0 · The Fool, the beginning of a journey
+> **QUEST** : Looking for golden opportunities in the professional world
 
 Having a deep interest in the world of technology makes me an aspiring Software Developer who is always oriented towards innovation and problem solving. I am looking for a golden opportunity to channel my energy and skills in a company that offers challenges and a supportive environment. To prepare for the transition to the professional world, I am currently dedicating my time to strengthening my technical foundation through rigorous self-learning, completing personal application projects, and completing online course curriculums to ensure my skills are aligned with current market needs.
 
@@ -160,4 +160,4 @@ me.displayGoals();
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0A5CFF,100:00C2FF&height=140&section=footer&reversal=true&text=Memento%20Mori&fontSize=30&fontColor=FFFFFF&fontAlignY=70" width="100%" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0A5CFF,100:00C2FF&height=140&section=footer&reversal=true&text=Memory%20of%20You&fontSize=30&fontColor=FFFFFF&fontAlignY=70" width="100%" alt="footer" />
